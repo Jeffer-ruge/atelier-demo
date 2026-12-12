@@ -1,4 +1,4 @@
-:HL["/atelier-demo/_next/static/css/b6885aa0f885de77.css","style"]
-:HL["/atelier-demo/_next/static/css/4cf4e68306e799b5.css","style"]
+:HL["/atelier-demo/_next/static/css/3e5ad1c9d5065ef2.css","style"]
+:HL["/atelier-demo/_next/static/css/81e83b861e3e32f3.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"_QpzbKYs4EwZny_RcKOwz","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"GFtZZRzxS-yKOIxHUG3mE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
